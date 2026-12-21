@@ -1,3 +1,7 @@
+/* ========================================
+   GLOBAL VARIABLES AND RESET
+======================================== */
+
 :root {
   --ink: #10241d;
   --deep-green: #145c3b;
@@ -11,9 +15,7 @@
   color-scheme: light;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
@@ -30,48 +32,29 @@ body {
   line-height: 1.55;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
+a { color: inherit; text-decoration: none; }
 
-button,
-summary {
-  font: inherit;
-}
+button, summary { font: inherit; }
 
-button,
-a,
-summary {
+button, a, summary {
   -webkit-tap-highlight-color: transparent;
 }
 
-button {
-  cursor: pointer;
-}
+button { cursor: pointer; }
 
 img {
   display: block;
   max-width: 100%;
 }
 
-h1,
-h2,
-h3,
-p,
-ul,
-ol {
-  margin: 0;
-}
+h1, h2, h3, p, ul, ol { margin: 0; }
 
-ul,
-ol {
+ul, ol {
   padding: 0;
   list-style: none;
 }
 
-h1,
-h2 {
+h1, h2 {
   letter-spacing: -0.035em;
   line-height: 1.16;
   font-weight: 750;
@@ -82,9 +65,7 @@ h2 {
   margin-bottom: 0.55rem;
 }
 
-p {
-  color: var(--body);
-}
+p { color: var(--body); }
 
 :focus-visible {
   outline: 2px solid #19774b;
@@ -142,14 +123,6 @@ p {
   flex: 0 0 auto;
 }
 
-/* Original high-resolution Outpickz logo */
-
-.brand img {
-  width: 8.42rem;
-  height: auto;
-  object-fit: contain;
-}
-
 .navigation {
   display: flex;
   align-items: center;
@@ -171,16 +144,6 @@ p {
   color: var(--deep-green);
 }
 
-.navigation > a.active::after {
-  content: "";
-  position: absolute;
-  bottom: 0.76rem;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: var(--deep-green);
-}
-
 /* ========================================
    BUTTONS
 ======================================== */
@@ -194,9 +157,7 @@ p {
   white-space: nowrap;
   font-weight: 700;
   line-height: 1.2;
-  transition:
-    background-color 0.2s,
-    color 0.2s;
+  transition: background-color 0.2s, color 0.2s;
 }
 
 .button .icon {
@@ -227,9 +188,7 @@ p {
   background: #dfece1;
 }
 
-.desktop-start {
-  margin-left: auto;
-}
+.desktop-start { margin-left: auto; }
 
 .menu-toggle,
 .mobile-start {
@@ -263,9 +222,7 @@ p {
   color: #092016;
 }
 
-.hero h1 span {
-  color: #216a4d;
-}
+.hero h1 span { color: #216a4d; }
 
 .hero p {
   max-width: 43rem;
@@ -282,7 +239,7 @@ p {
 }
 
 /* ========================================
-   INTRODUCTION SECTION
+   INTRODUCTION SECTIONS
 ======================================== */
 
 .intro-grid {
@@ -314,9 +271,7 @@ p {
   align-items: flex-start;
 }
 
-.definition-card {
-  background: #fff;
-}
+.definition-card { background: #fff; }
 
 .intro-card p {
   font-size: 0.81rem;
@@ -348,9 +303,7 @@ p {
   border: 0;
 }
 
-.who-card p {
-  flex: 1;
-}
+.who-card p { flex: 1; }
 
 .who-image {
   width: 31.3%;
@@ -360,9 +313,7 @@ p {
   border-radius: 0.45rem;
 }
 
-.panel {
-  border-radius: var(--radius);
-}
+.panel { border-radius: var(--radius); }
 
 /* ========================================
    HOW DROPSHIPPING WORKS
@@ -430,61 +381,7 @@ p {
 }
 
 /* ========================================
-   WHY CHOOSE OUTPICKZ
-======================================== */
-
-.why-grid {
-  display: grid;
-  grid-template-columns: 26.5% 1fr;
-  gap: 1.3rem;
-  margin-top: 1.75rem;
-  align-items: stretch;
-}
-
-.why-intro h2 {
-  color: #122c22;
-  font-size: 1.82rem;
-  line-height: 1.16;
-  margin-bottom: 0.55rem;
-}
-
-.short-rule {
-  display: block;
-  width: 3.5rem;
-  height: 1px;
-  background: #247657;
-  margin-bottom: 0.9rem;
-}
-
-.warehouse-image {
-  width: 100%;
-  height: auto;
-  border-radius: 0.45rem;
-  object-fit: cover;
-}
-
-.benefit-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.6rem 0.9rem;
-}
-
-.benefit {
-  min-height: 4rem;
-  border: 1px solid var(--border);
-  border-radius: 0.7rem;
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  padding: 0.65rem 0.8rem;
-  color: #121a16;
-  font-size: 0.78rem;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-/* ========================================
-   HOW DO YOU EARN
+   HOW DO YOU EARN?
 ======================================== */
 
 .earn {
@@ -558,48 +455,10 @@ p {
 }
 
 /* ========================================
-   SERVICES SECTION
+   FREQUENTLY ASKED QUESTIONS
 ======================================== */
 
-.services {
-  margin-top: 0.9rem;
-}
-
-.services h2 {
-  font-size: 1.79rem;
-  margin-bottom: 0.66rem;
-}
-
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border: 1px solid var(--border);
-  border-radius: 0.55rem;
-  padding: 0.9rem 0;
-}
-
-.service-grid li {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  font-size: 0.77rem;
-  font-weight: 700;
-  line-height: 1.45;
-  padding: 0 1.1rem;
-  color: #121b15;
-}
-
-.service-grid li + li {
-  border-left: 1px solid #e5eae5;
-}
-
-/* ========================================
-   FAQ SECTION
-======================================== */
-
-.faq {
-  margin-top: 1.65rem;
-}
+.faq { margin-top: 1.65rem; }
 
 .faq h2 {
   text-align: center;
@@ -658,9 +517,7 @@ p {
   line-height: 1;
 }
 
-.faq-toggle::before {
-  content: "+";
-}
+.faq-toggle::before { content: "+"; }
 
 .faq-item[open] .faq-toggle::before {
   content: "−";
@@ -695,119 +552,9 @@ p {
   padding: 0.6rem 1.15rem;
 }
 
-/* ========================================
-   FOOTER
-======================================== */
-
 .site-footer {
   background: #f8faf8;
   border-top: 1px solid #e8ece8;
-}
-
-.footer-inner {
-  padding: 1rem 1.45rem 0;
-}
-
-.footer-brand {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.6rem;
-  padding-bottom: 0.5rem;
-}
-
-/* Original high-resolution footer logo */
-
-.footer-brand img {
-  width: 11rem;
-  height: auto;
-  object-fit: contain;
-}
-
-.footer-brand p {
-  font-size: 0.68rem;
-  text-align: center;
-}
-
-.footer-row {
-  border-top: 1px solid #e7ebe7;
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-  padding: 0.64rem 0;
-}
-
-.footer-row h3 {
-  font-size: 0.75rem;
-  color: #18231c;
-  white-space: nowrap;
-  flex: 0 0 10.8rem;
-}
-
-.footer-row ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 1.85rem;
-  align-items: center;
-}
-
-.footer-row a {
-  font-size: 0.68rem;
-  color: #38433b;
-}
-
-.footer-row a:hover {
-  color: var(--deep-green);
-  text-decoration: underline;
-}
-
-.contact-row {
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.contact-group,
-.social-group {
-  display: flex;
-  align-items: center;
-  gap: 1.9rem;
-}
-
-.contact-group h3,
-.social-group h3 {
-  flex: initial;
-}
-
-.contact-group a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  overflow-wrap: anywhere;
-}
-
-.contact-group a .icon {
-  color: var(--green);
-  width: 0.9rem;
-  height: 0.9rem;
-}
-
-.social-group > div {
-  display: flex;
-  gap: 0.6rem;
-}
-
-.social-group a {
-  width: 1.5rem;
-  height: 1.5rem;
-  border-radius: 50%;
-  background: #fff;
-  display: grid;
-  place-items: center;
-}
-
-.social-group .icon {
-  width: 0.75rem;
-  height: 0.75rem;
 }
 
 .copyright {
@@ -819,21 +566,14 @@ p {
 }
 
 /* ========================================
-   SMALLER LAPTOPS AND LANDSCAPE TABLETS
+   SMALLER LAPTOPS
 ======================================== */
 
 @media (max-width: 1199px) {
-  :root {
-    font-size: clamp(13px, 1.4vw, 17px);
-  }
+  :root { font-size: clamp(13px, 1.4vw, 17px); }
 
-  .header-inner {
-    gap: 1rem;
-  }
-
-  .navigation {
-    gap: 0.7rem;
-  }
+  .header-inner { gap: 1rem; }
+  .navigation { gap: 0.7rem; }
 }
 
 /* ========================================
@@ -841,18 +581,11 @@ p {
 ======================================== */
 
 @media (max-width: 1050px) {
-  :root {
-    font-size: 15px;
-  }
+  :root { font-size: 15px; }
 
   .header-inner {
     min-height: 4rem;
     justify-content: space-between;
-  }
-
-  .brand img {
-    width: 8.4rem;
-    height: auto;
   }
 
   .menu-toggle {
@@ -910,39 +643,8 @@ p {
     padding: 1.5rem 1.1rem 0.7rem;
   }
 
-  .step {
-    padding-inline: 0.5rem;
-  }
-
-  .step p {
-    font-size: 0.75rem;
-  }
-
-  .benefit {
-    padding: 0.6rem;
-    gap: 0.55rem;
-  }
-
-  .benefit .icon-tile {
-    width: 2.1rem;
-    height: 2.1rem;
-  }
-
-  .footer-row {
-    gap: 1rem;
-  }
-
-  .footer-row h3 {
-    flex-basis: 8rem;
-  }
-
-  .contact-row h3 {
-    flex-basis: auto;
-  }
-
-  .footer-row ul {
-    gap: 0.5rem 1.1rem;
-  }
+  .step { padding-inline: 0.5rem; }
+  .step p { font-size: 0.75rem; }
 }
 
 /* ========================================
@@ -950,29 +652,17 @@ p {
 ======================================== */
 
 @media (max-width: 800px) {
-  .container {
-    width: 92%;
-  }
+  .container { width: 92%; }
 
-  .desktop-break {
-    display: none;
-  }
+  .desktop-break { display: none; }
 
-  h2 {
-    font-size: 1.5rem;
-  }
+  h2 { font-size: 1.5rem; }
 
-  .intro-grid {
-    gap: 1rem;
-  }
+  .intro-grid { gap: 1rem; }
 
-  .intro-grid h2 {
-    font-size: 1.25rem;
-  }
+  .intro-grid h2 { font-size: 1.25rem; }
 
-  .intro-card p {
-    font-size: 0.87rem;
-  }
+  .intro-card p { font-size: 0.87rem; }
 
   .definition-card {
     gap: 0.65rem;
@@ -1000,74 +690,12 @@ p {
     padding: 0.75rem;
   }
 
-  .step-arrow {
-    display: none;
-  }
-
-  .step p {
-    font-size: 0.85rem;
-  }
-
-  .why-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .why-intro {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.7rem 1rem;
-    align-items: center;
-  }
-
-  .why-intro h2 {
-    margin: 0;
-  }
-
-  .short-rule {
-    display: none;
-  }
-
-  .warehouse-image {
-    width: 100%;
-  }
-
-  .benefit {
-    font-size: 0.84rem;
-  }
+  .step-arrow { display: none; }
+  .step p { font-size: 0.85rem; }
 
   .earn {
     gap: 1rem;
     padding: 1.2rem;
-  }
-
-  .service-grid {
-    grid-template-columns: repeat(2, 1fr);
-    padding: 0;
-  }
-
-  .service-grid li {
-    padding: 0.9rem;
-    font-size: 0.85rem;
-  }
-
-  .service-grid li:nth-child(3) {
-    border-left: 0;
-  }
-
-  .service-grid li:nth-child(n + 3) {
-    border-top: 1px solid var(--border);
-  }
-
-  .footer-row {
-    align-items: flex-start;
-  }
-
-  .footer-row a {
-    font-size: 0.8rem;
-  }
-
-  .contact-row {
-    flex-wrap: wrap;
   }
 }
 
@@ -1076,30 +704,20 @@ p {
 ======================================== */
 
 @media (max-width: 600px) {
-  :root {
-    font-size: 16px;
-  }
+  :root { font-size: 16px; }
 
-  html {
-    scroll-padding-top: 1rem;
-  }
+  html { scroll-padding-top: 1rem; }
 
-  body {
-    font-size: 0.95rem;
-  }
+  body { font-size: 0.95rem; }
 
   .main-content {
     padding-top: 0.8rem;
     padding-bottom: 1.1rem;
   }
 
-  .header-inner {
-    min-height: 3.8rem;
-  }
+  .header-inner { min-height: 3.8rem; }
 
-  .desktop-start {
-    display: none;
-  }
+  .desktop-start { display: none; }
 
   .mobile-start {
     display: inline-flex;
@@ -1124,9 +742,7 @@ p {
     padding: 1.3rem 0.9rem 0.85rem;
   }
 
-  .hero {
-    border-radius: 0.9rem;
-  }
+  .hero { border-radius: 0.9rem; }
 
   .hero-image {
     aspect-ratio: 1.8;
@@ -1134,9 +750,7 @@ p {
     object-position: center;
   }
 
-  .button-primary {
-    min-height: 2.75rem;
-  }
+  .button-primary { min-height: 2.75rem; }
 
   .intro-grid {
     grid-template-columns: 1fr;
@@ -1144,22 +758,16 @@ p {
     margin-top: 1.3rem;
   }
 
-  .intro-grid h2 {
-    font-size: 1.35rem;
-  }
+  .intro-grid h2 { font-size: 1.35rem; }
 
   .intro-card {
     min-height: 0;
     padding: 0.9rem;
   }
 
-  .intro-card p {
-    font-size: 0.9rem;
-  }
+  .intro-card p { font-size: 0.9rem; }
 
-  .definition-card {
-    gap: 0.8rem;
-  }
+  .definition-card { gap: 0.8rem; }
 
   .who-card {
     flex-direction: row;
@@ -1171,67 +779,28 @@ p {
     max-height: none;
   }
 
-  .who-card p {
-    min-width: 0;
-  }
+  .who-card p { min-width: 0; }
 
   .works {
     margin-top: 1.3rem;
     padding: 1rem;
   }
 
-  .works h2 {
-    font-size: 1.43rem;
-  }
+  .works h2 { font-size: 1.43rem; }
 
   .step-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.6rem;
   }
 
-  .step {
-    min-height: 7.2rem;
-  }
+  .step { min-height: 7.2rem; }
 
   .step:last-child {
     grid-column: 1 / -1;
     min-height: 0;
   }
 
-  .step p {
-    font-size: 0.84rem;
-  }
-
-  .why-grid {
-    margin-top: 1.3rem;
-    gap: 0.9rem;
-  }
-
-  .why-intro {
-    display: block;
-  }
-
-  .why-intro h2 {
-    font-size: 1.55rem;
-    margin-bottom: 0.65rem;
-  }
-
-  .warehouse-image {
-    aspect-ratio: 2.7;
-    object-fit: cover;
-  }
-
-  .benefit-grid {
-    grid-template-columns: 1fr;
-    gap: 0.55rem;
-  }
-
-  .benefit {
-    min-height: 3.6rem;
-    font-size: 0.89rem;
-    padding: 0.7rem 0.8rem;
-    gap: 0.75rem;
-  }
+  .step p { font-size: 0.84rem; }
 
   .earn {
     grid-template-columns: 1fr;
@@ -1241,39 +810,20 @@ p {
   }
 
   .earn h2,
-  .services h2,
   .faq h2 {
     font-size: 1.5rem;
   }
 
-  .earn-copy p {
-    font-size: 0.9rem;
-  }
+  .earn-copy p { font-size: 0.9rem; }
 
-  .formula {
-    padding: 0.65rem 0.75rem;
-  }
+  .formula { padding: 0.65rem 0.75rem; }
 
   .formula > div {
     gap: 0.75rem;
     font-size: 0.9rem;
   }
 
-  .services,
-  .faq {
-    margin-top: 1.3rem;
-  }
-
-  .service-grid li {
-    padding: 0.75rem 0.6rem;
-    gap: 0.5rem;
-    font-size: 0.8rem;
-  }
-
-  .service-grid .icon-tile {
-    width: 2rem;
-    height: 2rem;
-  }
+  .faq { margin-top: 1.3rem; }
 
   .faq-grid {
     grid-template-columns: 1fr;
@@ -1296,111 +846,38 @@ p {
     padding: 1.1rem 0.85rem;
   }
 
-  .final-cta h2 {
-    font-size: 1.32rem;
-  }
+  .final-cta h2 { font-size: 1.32rem; }
 
   .final-cta .button {
     font-size: 0.85rem;
     min-height: 2.75rem;
   }
 
-  .footer-inner {
-    padding: 1rem 0.25rem 0;
-  }
-
-  .footer-brand p {
-    font-size: 0.8rem;
-  }
-
-  .footer-row {
-    flex-direction: column;
-    gap: 0.5rem;
-    padding: 0.85rem 0;
-  }
-
-  .footer-row h3 {
-    flex-basis: auto;
-    font-size: 0.85rem;
-  }
-
-  .footer-row a {
-    font-size: 0.82rem;
-  }
-
-  .footer-row ul {
-    gap: 0.4rem 1.1rem;
-  }
-
-  .contact-group,
-  .social-group {
-    flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-  }
-
-  .social-group a {
-    width: 2.4rem;
-    height: 2.4rem;
-  }
-
-  .social-group .icon {
-    width: 1rem;
-    height: 1rem;
-  }
-
-  .copyright {
-    font-size: 0.7rem;
-  }
+  .copyright { font-size: 0.7rem; }
 }
 
-/* ========================================
-   EXTRA SMALL MOBILE DEVICES
-======================================== */
-
 @media (max-width: 360px) {
-  .who-card {
-    flex-direction: column;
-  }
+  .who-card { flex-direction: column; }
 
   .who-image {
     width: 100%;
     max-height: 11rem;
   }
 
-  .service-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .service-grid li + li {
-    border-left: 0;
-    border-top: 1px solid var(--border);
-  }
-
-  .step-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .step {
-    min-height: 0;
-  }
+  .step-grid { grid-template-columns: 1fr; }
 }
 
 /* ========================================
-   REDUCED MOTION ACCESSIBILITY
+   ACCESSIBILITY
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+  html { scroll-behavior: auto; }
 
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     transition-duration: 0s !important;
   }
 }
-
 
 /* ========================================
    BUTTON HOVER EFFECTS
@@ -1418,11 +895,7 @@ p {
   transition: transform 0.3s ease;
 }
 
-/* Hover effects for desktop and laptop */
-
 @media (hover: hover) and (pointer: fine) {
-
-  /* Primary green buttons */
   .button-primary:hover {
     background-color: #0d472d;
     color: #ffffff;
@@ -1430,7 +903,6 @@ p {
     box-shadow: 0 6px 18px rgba(22, 94, 60, 0.22);
   }
 
-  /* Light green navbar button */
   .button-soft:hover {
     background-color: #165e3c;
     color: #ffffff;
@@ -1438,20 +910,15 @@ p {
     box-shadow: 0 6px 18px rgba(22, 94, 60, 0.15);
   }
 
-  /* Arrow movement */
   .button:hover .icon {
     transform: translateX(4px);
   }
 }
 
-/* Button click effect for all devices */
-
 .button:active {
   transform: scale(0.97);
   box-shadow: none;
 }
-
-/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
   .button,
@@ -1467,31 +934,21 @@ p {
 }
 
 /* ========================================
-   PREMIUM WEBSITE SPACING
+   PROFESSIONAL WEBSITE SPACING
 ======================================== */
 
-/* Navbar */
-
-.header-inner {
-  min-height: 4.6rem;
-}
-
-/* Main content */
+.header-inner { min-height: 4.6rem; }
 
 .main-content {
   padding-top: 1.5rem;
   padding-bottom: 3rem;
 }
 
-/* Hero section */
-
 .hero-copy {
   padding: 2.5rem 1.5rem 1.8rem;
 }
 
-.hero h1 {
-  line-height: 1.18;
-}
+.hero h1 { line-height: 1.18; }
 
 .hero p {
   margin-top: 1.2rem;
@@ -1499,33 +956,19 @@ p {
   line-height: 1.7;
 }
 
-/* Section headings */
-
-h2 {
-  margin-bottom: 1rem;
-}
-
-/* Space between main sections */
+h2 { margin-bottom: 1rem; }
 
 .intro-grid,
 .works,
-.why-grid,
 .earn,
-.services,
 .faq,
 .final-cta {
   margin-top: 3rem;
 }
 
-/* Introduction section */
+.intro-grid { gap: 1.8rem; }
 
-.intro-grid {
-  gap: 1.8rem;
-}
-
-.intro-grid h2 {
-  margin-bottom: .9rem;
-}
+.intro-grid h2 { margin-bottom: 0.9rem; }
 
 .intro-card {
   padding: 1.5rem;
@@ -1533,126 +976,54 @@ h2 {
   min-height: 10.5rem;
 }
 
-.intro-card p {
-  line-height: 1.8;
-}
+.intro-card p { line-height: 1.8; }
 
 .who-card {
   padding: 1.2rem;
   gap: 1.2rem;
 }
 
-/* How dropshipping works */
+.works { padding: 1.8rem; }
 
-.works {
-  padding: 1.8rem;
-}
+.works h2 { margin-bottom: 1.5rem; }
 
-.works h2 {
-  margin-bottom: 1.5rem;
-}
-
-.step-grid {
-  gap: 1rem;
-}
+.step-grid { gap: 1rem; }
 
 .step {
   padding: 1rem;
   min-height: 9rem;
 }
 
-.step-number {
-  margin-bottom: .7rem;
-}
+.step-number { margin-bottom: 0.7rem; }
 
-.step > .icon {
-  margin-bottom: .7rem;
-}
+.step > .icon { margin-bottom: 0.7rem; }
 
-.step p {
-  line-height: 1.6;
-}
+.step p { line-height: 1.6; }
 
 .step-arrow {
   right: -1rem;
   width: 1rem;
 }
 
-/* Why choose Outpickz */
-
-.why-grid {
-  gap: 1.8rem;
-}
-
-.why-intro h2 {
-  line-height: 1.25;
-  margin-bottom: .8rem;
-}
-
-.short-rule {
-  margin-bottom: 1.2rem;
-}
-
-.benefit-grid {
-  gap: .9rem;
-}
-
-.benefit {
-  padding: 1rem;
-  gap: 1rem;
-  min-height: 4.8rem;
-  line-height: 1.6;
-}
-
-/* How do you earn */
-
 .earn {
   padding: 2rem;
   gap: 2rem;
 }
 
-.earn h2 {
-  margin-bottom: 1rem;
-}
+.earn h2 { margin-bottom: 1rem; }
 
-.earn-copy p {
-  line-height: 1.8;
-}
+.earn-copy p { line-height: 1.8; }
 
 .formula {
   padding: 1.2rem;
-  gap: .8rem;
+  gap: 0.8rem;
 }
 
-.formula > div {
-  min-height: 2.6rem;
-}
+.formula > div { min-height: 2.6rem; }
 
-/* Services */
+.faq h2 { margin-bottom: 1.4rem; }
 
-.services h2 {
-  margin-bottom: 1.1rem;
-}
-
-.service-grid {
-  padding: 1.2rem 0;
-}
-
-.service-grid li {
-  padding-inline: 1.2rem;
-  gap: 1rem;
-  line-height: 1.6;
-}
-
-/* Frequently asked questions */
-
-.faq h2 {
-  margin-bottom: 1.4rem;
-}
-
-.faq-grid {
-  gap: .8rem 1rem;
-}
+.faq-grid { gap: 0.8rem 1rem; }
 
 .faq-item summary {
   padding: 1rem 1.1rem;
@@ -1665,8 +1036,6 @@ h2 {
   line-height: 1.8;
 }
 
-/* Final call-to-action section */
-
 .final-cta {
   padding: 2rem 1.5rem;
 }
@@ -1676,40 +1045,16 @@ h2 {
   line-height: 1.4;
 }
 
-/* Footer */
-
-.footer-inner {
-  padding-top: 1.8rem;
-}
-
-.footer-brand {
-  gap: .9rem;
-  padding-bottom: 1.2rem;
-}
-
-.footer-row {
-  padding-block: 1rem;
-}
-
-.footer-row ul {
-  row-gap: .7rem;
-}
-
-.copyright {
-  padding: 1.2rem 0;
-}
+.copyright { padding: 1.2rem 0; }
 
 /* ========================================
-   TABLET SPACING
+   RESPONSIVE SPACING
 ======================================== */
 
 @media (max-width: 1050px) {
-
   .intro-grid,
   .works,
-  .why-grid,
   .earn,
-  .services,
   .faq,
   .final-cta {
     margin-top: 2.5rem;
@@ -1721,72 +1066,27 @@ h2 {
 
   .intro-card {
     padding: 1.2rem;
-    gap: .9rem;
+    gap: 0.9rem;
   }
 
-  .works {
-    padding: 1.4rem;
-  }
+  .works { padding: 1.4rem; }
 
-  .step {
-    padding: .8rem;
-  }
-
-  .benefit {
-    padding: .9rem;
-    gap: .7rem;
-  }
+  .step { padding: 0.8rem; }
 
   .earn {
     padding: 1.5rem;
     gap: 1.5rem;
   }
-
-  .service-grid li {
-    padding-inline: .9rem;
-  }
 }
-
-/* ========================================
-   PORTRAIT TABLET SPACING
-======================================== */
 
 @media (max-width: 800px) {
-
-  .intro-grid {
-    gap: 1.2rem;
-  }
-
-  .step-grid {
-    gap: 1rem;
-  }
-
-  .why-grid {
-    gap: 1.2rem;
-  }
-
-  .service-grid {
-    padding: 0;
-  }
-
-  .service-grid li {
-    padding: 1.2rem;
-  }
-
-  .faq-grid {
-    gap: .8rem;
-  }
+  .intro-grid { gap: 1.2rem; }
+  .step-grid { gap: 1rem; }
+  .faq-grid { gap: 0.8rem; }
 }
 
-/* ========================================
-   MOBILE SPACING
-======================================== */
-
 @media (max-width: 600px) {
-
-  .header-inner {
-    min-height: 4rem;
-  }
+  .header-inner { min-height: 4rem; }
 
   .main-content {
     padding-top: 1rem;
@@ -1797,9 +1097,7 @@ h2 {
     padding: 1.8rem 1rem 1.4rem;
   }
 
-  .hero h1 {
-    line-height: 1.2;
-  }
+  .hero h1 { line-height: 1.2; }
 
   .hero p {
     margin-top: 1rem;
@@ -1809,131 +1107,60 @@ h2 {
 
   .intro-grid,
   .works,
-  .why-grid,
   .earn,
-  .services,
   .faq,
   .final-cta {
     margin-top: 2rem;
   }
 
-  .intro-grid {
-    gap: 1.8rem;
-  }
+  .intro-grid { gap: 1.8rem; }
 
   .intro-card {
     padding: 1.1rem;
     min-height: 0;
   }
 
-  .who-card {
-    gap: .8rem;
-  }
+  .who-card { gap: 0.8rem; }
 
-  .works {
-    padding: 1.1rem;
-  }
+  .works { padding: 1.1rem; }
 
-  .step-grid {
-    gap: .8rem;
-  }
+  .step-grid { gap: 0.8rem; }
 
   .step {
-    padding: .9rem;
+    padding: 0.9rem;
     min-height: 8rem;
   }
 
-  .step:last-child {
-    min-height: 0;
-  }
-
-  .benefit-grid {
-    gap: .75rem;
-  }
-
-  .benefit {
-    padding: .9rem;
-    min-height: 4rem;
-  }
+  .step:last-child { min-height: 0; }
 
   .earn {
     padding: 1.2rem;
     gap: 1.2rem;
   }
 
-  .formula {
-    padding: .8rem;
-  }
+  .formula { padding: 0.8rem; }
 
-  .service-grid {
-    padding: 0;
-  }
-
-  .service-grid li {
-    padding: 1rem .7rem;
-    gap: .6rem;
-  }
-
-  .faq-grid {
-    gap: .7rem;
-  }
+  .faq-grid { gap: 0.7rem; }
 
   .faq-item summary {
-    padding: .9rem;
+    padding: 0.9rem;
     min-height: 3rem;
   }
 
-  .final-cta {
-    padding: 1.6rem 1rem;
-  }
+  .final-cta { padding: 1.6rem 1rem; }
 
-  .footer-inner {
-    padding-top: 1.5rem;
-  }
-
-  .footer-brand {
-    padding-bottom: 1.2rem;
-  }
-
-  .footer-row {
-    padding-block: 1.1rem;
-    gap: .7rem;
-  }
-
-  .footer-row ul {
-    gap: .6rem 1rem;
-  }
-
-  .copyright {
-    padding: 1rem 0;
-  }
+  .copyright { padding: 1rem 0; }
 }
-
-/* ========================================
-   EXTRA SMALL MOBILE DEVICES
-======================================== */
 
 @media (max-width: 360px) {
-
-  .step {
-    min-height: 0;
-  }
-
-  .intro-card {
-    padding: .9rem;
-  }
-
-  .works {
-    padding: .9rem;
-  }
-
-  .earn {
-    padding: 1rem;
-  }
+  .step { min-height: 0; }
+  .intro-card { padding: 0.9rem; }
+  .works { padding: 0.9rem; }
+  .earn { padding: 1rem; }
 }
 
 /* ========================================
-   STICKY NAVBAR & ACTIVE SECTION
+   STICKY NAVBAR
 ======================================== */
 
 .site-header {
@@ -1947,13 +1174,12 @@ h2 {
   box-shadow: 0 2px 12px rgba(16, 36, 29, 0.04);
 }
 
-/* Prevent sections from being hidden by the navbar */
 html {
   scroll-padding-top: var(--sticky-header-offset, 5.5rem);
 }
 
 /* ========================================
-   ACTIVE NAVIGATION LINK
+   ACTIVE NAVIGATION HIGHLIGHT
 ======================================== */
 
 .navigation > a:not(.button) {
@@ -1962,12 +1188,10 @@ html {
   transition: color 0.25s ease;
 }
 
-/* Replace previous active underline */
 .navigation > a.active::after {
   display: none;
 }
 
-/* Rounded green highlight */
 .navigation > a:not(.button)::before {
   content: "";
   position: absolute;
@@ -1992,7 +1216,6 @@ html {
   transform: translateY(-50%) scale(1);
 }
 
-/* Desktop hover */
 @media (hover: hover) and (pointer: fine) {
   .navigation > a:not(.button):hover {
     color: #145c3b;
@@ -2005,12 +1228,14 @@ html {
 }
 
 /* ========================================
-   MOBILE AND TABLET STICKY NAVIGATION
+   MOBILE STICKY NAVIGATION
 ======================================== */
 
 @media (max-width: 1050px) {
   .navigation {
-    max-height: calc(100dvh - var(--sticky-header-offset, 5.5rem));
+    max-height: calc(
+      100dvh - var(--sticky-header-offset, 5.5rem)
+    );
     overflow-y: auto;
     overscroll-behavior: contain;
   }
@@ -2030,7 +1255,6 @@ html {
   }
 }
 
-/* Reduced motion accessibility */
 @media (prefers-reduced-motion: reduce) {
   .navigation > a:not(.button),
   .navigation > a:not(.button)::before {
@@ -2041,57 +1265,51 @@ html {
 /* ========================================
    DESKTOP NAVBAR ALIGNMENT
 ======================================== */
+
 @media (min-width: 1051px) {
   .header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
   }
+
   .brand {
     display: inline-flex;
     align-items: center;
     flex-shrink: 0;
   }
+
   .navigation {
     flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
   }
+
   .desktop-start {
     flex-shrink: 0;
     margin-left: 0;
   }
 }
 
-/* MOBILE LOGO */
 @media (max-width: 600px) {
   .brand {
     display: inline-flex;
     align-items: center;
     flex-shrink: 0;
   }
-  .brand img {
-    width: 155px;
-    height: auto;
-    object-fit: contain;
-    image-rendering: auto;
-  }
+
   .header-inner {
     align-items: center;
     min-height: 68px;
   }
 }
-@media (max-width: 360px) {
-  .brand img {
-    width: 145px;
-    height: auto;
-  }
-}
 
 /* ========================================
-   WHY CHOOSE OUTPICKZ — EDITORIAL SHOWCASE
+   WHY CHOOSE OUTPICKZ
+   IMAGE-CENTERED LAYOUT
 ======================================== */
+
 .why-showcase {
   margin-top: 3rem;
   padding: 0.25rem 0;
@@ -2119,10 +1337,12 @@ html {
   margin: 0 auto;
 }
 
-/* Two benefit groups surrounding the central photograph */
 .why-showcase-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr);
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1.25fr)
+    minmax(0, 1fr);
   align-items: stretch;
   gap: clamp(16px, 1.6vw, 28px);
   padding: clamp(16px, 2.1vw, 32px);
@@ -2188,14 +1408,17 @@ html {
   object-position: 52% center;
 }
 
-/* Tablets and compact laptops */
+/* Why Choose — Tablets */
+
 @media (max-width: 1050px) {
   .why-showcase { margin-top: 2.5rem; }
+
   .why-showcase-layout {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 1.5rem;
     padding: 1.2rem;
   }
+
   .why-showcase-photo {
     grid-column: 1 / -1;
     grid-row: 1;
@@ -2203,43 +1426,58 @@ html {
     aspect-ratio: 2.7;
     margin-bottom: 0.6rem;
   }
+
   .why-showcase-list {
     grid-template-rows: repeat(3, minmax(0, 1fr));
   }
+
   .why-showcase-item {
     font-size: 0.95rem;
     padding: 0.9rem 0;
   }
 }
 
-/* Mobile */
+/* Why Choose — Mobile */
+
 @media (max-width: 600px) {
   .why-showcase { margin-top: 2rem; }
-  .why-showcase-heading { margin-bottom: 1.1rem; }
-  .why-showcase-heading h2 { font-size: 1.55rem; }
+
+  .why-showcase-heading {
+    margin-bottom: 1.1rem;
+  }
+
+  .why-showcase-heading h2 {
+    font-size: 1.55rem;
+  }
+
   .why-showcase-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
     padding: 1rem;
     border-radius: 0.8rem;
   }
+
   .why-showcase-photo {
     grid-column: 1;
     grid-row: 1;
     aspect-ratio: 1.8;
     margin-bottom: 0.5rem;
   }
+
   .why-showcase-list {
     grid-template-rows: none;
   }
+
   .why-showcase-list-right > .why-showcase-item:first-child {
     border-top: 1px solid #dce8dc;
   }
+
   .why-showcase-item {
     font-size: 0.9rem;
     padding: 0.95rem 0;
     gap: 0.8rem;
   }
+
   .why-showcase-icon {
     width: 2.45rem;
     height: 2.45rem;
@@ -2252,188 +1490,7 @@ html {
 }
 
 /* ========================================
-   WHAT OUTPICKZ HANDLES FOR YOU
-   OPERATIONS PANEL WITH VERTICAL SERVICE RAIL
-======================================== */
-
-.handling-section {
-  margin-top: 3rem;
-}
-
-.handling-panel {
-  display: grid;
-  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
-  align-items: stretch;
-  overflow: hidden;
-  border: 1px solid #e0e9e1;
-  border-radius: 1rem;
-  background: #ffffff;
-}
-
-/* Compact dark green heading contrasts with the white service list */
-
-.handling-heading {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  padding: clamp(1.5rem, 3.5vw, 3rem);
-  background: #145c3b;
-}
-
-.handling-heading h2 {
-  max-width: 13ch;
-  margin: 0;
-  color: #ffffff;
-  font-size: clamp(1.8rem, 2.7vw, 2.4rem);
-  font-weight: 750;
-  line-height: 1.2;
-  letter-spacing: -0.035em;
-}
-
-/* Open service list: one continuous visual rail, no separate cards */
-
-.handling-list {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  align-content: center;
-  min-width: 0;
-  padding: 1rem clamp(1.4rem, 3.4vw, 3rem);
-  list-style: none;
-  margin: 0;
-}
-
-.handling-item {
-  position: relative;
-  display: grid;
-  grid-template-columns: 2.7rem minmax(0, 1fr);
-  align-items: center;
-  gap: 1.05rem;
-  min-height: 4.15rem;
-  padding: 0.7rem 0;
-}
-
-/* Fine connecting line: visual grouping, not a required step sequence */
-
-.handling-item:not(:last-child)::before {
-  content: "";
-  position: absolute;
-  left: 1.35rem;
-  top: 50%;
-  bottom: -50%;
-  width: 1px;
-  background: #cbded0;
-}
-
-.handling-item:not(:last-child)::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 3.75rem;
-  right: 0;
-  height: 1px;
-  background: #edf1ed;
-}
-
-.handling-icon {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 2.7rem;
-  height: 2.7rem;
-  border-radius: 50%;
-  background: #eaf3e9;
-  color: #216a4d;
-  border: 1px solid #dceadd;
-}
-
-.handling-icon .icon {
-  width: 1.3rem;
-  height: 1.3rem;
-}
-
-.handling-label {
-  min-width: 0;
-  color: #152e22;
-  font-size: 0.97rem;
-  font-weight: 700;
-  line-height: 1.55;
-  overflow-wrap: break-word;
-}
-
-/* Tablet layout */
-
-@media (max-width: 1050px) {
-  .handling-section { margin-top: 2.5rem; }
-
-  .handling-panel {
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-  }
-
-  .handling-heading { padding: 1.6rem; }
-
-  .handling-heading h2 {
-    font-size: clamp(1.6rem, 3vw, 2rem);
-  }
-
-  .handling-list { padding: 0.8rem 1.4rem; }
-
-  .handling-item { gap: 0.85rem; }
-  .handling-item:not(:last-child)::after { left: 3.55rem; }
-}
-
-/* Phones: green title header above the vertical service list */
-
-@media (max-width: 600px) {
-  .handling-section { margin-top: 2rem; }
-
-  .handling-panel {
-    grid-template-columns: minmax(0, 1fr);
-    border-radius: 0.8rem;
-  }
-
-  .handling-heading { padding: 1.35rem 1.2rem; }
-
-  .handling-heading h2 {
-    max-width: none;
-    font-size: 1.55rem;
-    line-height: 1.25;
-  }
-
-  .handling-list { padding: 0.65rem 1.1rem; }
-
-  .handling-item {
-    grid-template-columns: 2.4rem minmax(0, 1fr);
-    gap: 0.85rem;
-    min-height: 3.85rem;
-    padding: 0.75rem 0;
-  }
-
-  .handling-icon {
-    width: 2.4rem;
-    height: 2.4rem;
-  }
-
-  .handling-icon .icon {
-    width: 1.15rem;
-    height: 1.15rem;
-  }
-
-  .handling-item:not(:last-child)::before { left: 1.2rem; }
-  .handling-item:not(:last-child)::after { left: 3.25rem; }
-  .handling-label { font-size: 0.9rem; }
-}
-
-@media (max-width: 360px) {
-  .handling-heading { padding: 1.15rem 1rem; }
-  .handling-list { padding-inline: 0.85rem; }
-}
-
-/* ========================================
-   APPROVED COMPACT SPLIT HERO
-   Overrides only the Overview hero section
+   COMPACT SPLIT HERO
 ======================================== */
 
 .hero.hero--split {
@@ -2500,7 +1557,8 @@ html {
   object-position: center;
 }
 
-/* Smaller laptops and landscape tablets */
+/* Hero — Tablets */
+
 @media (max-width: 1050px) {
   .hero.hero--split {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -2524,33 +1582,19 @@ html {
   }
 }
 
-/* Portrait tablets and phones */
 @media (max-width: 800px) {
   .hero.hero--split {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .hero--split .hero-copy {
-    padding: 25px 24px;
-  }
-
   .hero--split h1 {
     font-size: clamp(28px, 4.8vw, 40px);
-  }
-
-  .hero--split .hero-media {
-    min-height: 0;
-    aspect-ratio: 2.15;
   }
 }
 
 @media (max-width: 600px) {
   .hero.hero--split {
     border-radius: 0.85rem;
-  }
-
-  .hero--split .hero-copy {
-    padding: 22px 18px 24px;
   }
 
   .hero--split h1 {
@@ -2563,33 +1607,14 @@ html {
     margin: 0.85rem 0 1.1rem;
     line-height: 1.65;
   }
-
-  .hero--split .hero-media {
-    aspect-ratio: 1.75;
-  }
 }
 
-/* Very small phones */
 @media (max-width: 360px) {
-  .hero--split .hero-copy {
-    padding: 20px 15px 22px;
-  }
-
-  .hero--split h1 {
-    font-size: 25px;
-  }
-
-  .hero--split p {
-    font-size: 13.5px;
-  }
-
-  .hero--split .hero-media {
-    aspect-ratio: 1.65;
-  }
+  .hero--split p { font-size: 13.5px; }
 }
 
 /* ========================================
-   SIMPLIFIED FOOTER — CREATOR CLUB STYLE
+   SIMPLIFIED FOOTER
 ======================================== */
 
 .footer-simple {
@@ -2599,7 +1624,10 @@ html {
 
 .footer-simple-inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.85fr) minmax(0, 1fr);
+  grid-template-columns:
+    minmax(0, 1.5fr)
+    minmax(0, 0.85fr)
+    minmax(0, 1fr);
   align-items: start;
   gap: clamp(1.2rem, 4vw, 3rem);
   padding: 2rem 0 1.8rem;
@@ -2613,24 +1641,13 @@ html {
   min-width: 0;
 }
 
-.footer-simple-brand > a {
-  display: inline-flex;
-  width: 11rem;
-  max-width: 100%;
-}
-
-.footer-simple-brand img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
 .footer-simple-brand p {
   color: #45564b;
   font-size: 0.85rem;
   line-height: 1.65;
 }
+
+/* Social media icons */
 
 .footer-simple-socials {
   display: flex;
@@ -2650,14 +1667,19 @@ html {
   border: 1px solid #dce9dc;
   border-radius: 50%;
   color: #145c3b;
-  transition: background-color 0.25s ease, color 0.25s ease,
-    border-color 0.25s ease, transform 0.25s ease;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
 }
 
 .footer-simple-socials a .icon {
   width: 1.05rem;
   height: 1.05rem;
 }
+
+/* Important Links and Contact */
 
 .footer-simple-group {
   min-width: 0;
@@ -2710,6 +1732,8 @@ html {
   border-top: 1px solid #e5ebe5;
 }
 
+/* Footer hover effects */
+
 @media (hover: hover) and (pointer: fine) {
   .footer-simple-socials a:hover {
     background: #145c3b;
@@ -2724,7 +1748,7 @@ html {
   }
 }
 
-/* Tablets */
+/* Footer — Tablets */
 
 @media (max-width: 800px) {
   .footer-simple-inner {
@@ -2738,7 +1762,7 @@ html {
   }
 }
 
-/* Small phones */
+/* Footer — Mobile */
 
 @media (max-width: 600px) {
   .footer-simple-inner {
@@ -2749,10 +1773,6 @@ html {
 
   .footer-simple-brand {
     grid-column: auto;
-  }
-
-  .footer-simple-brand > a {
-    width: 155px;
   }
 
   .footer-simple-group {
@@ -2782,7 +1802,7 @@ html {
 }
 
 /* ========================================
-   SHORTER HERO CONTENT
+   SHORTER HERO CONTENT AND HEIGHT
 ======================================== */
 
 .hero--split .hero-copy {
@@ -2805,17 +1825,29 @@ html {
 }
 
 @media (min-width: 801px) and (max-width: 1050px) {
-  .hero--split .hero-copy { padding: 24px; }
-  .hero--split h1 { font-size: clamp(27px, 3.35vw, 39px); }
-  .hero--split .hero-media { min-height: 300px; }
+  .hero--split .hero-copy {
+    padding: 24px;
+  }
+
+  .hero--split h1 {
+    font-size: clamp(27px, 3.35vw, 39px);
+  }
+
+  .hero--split .hero-media {
+    min-height: 300px;
+  }
 }
 
 @media (max-width: 800px) {
-  .hero--split .hero-copy { padding: 25px 24px; }
+  .hero--split .hero-copy {
+    padding: 25px 24px;
+  }
+
   .hero--split h1 {
     max-width: 22ch;
     font-size: clamp(28px, 4.8vw, 40px);
   }
+
   .hero--split .hero-media {
     min-height: 0;
     aspect-ratio: 2.15;
@@ -2823,21 +1855,38 @@ html {
 }
 
 @media (max-width: 600px) {
-  .hero--split .hero-copy { padding: 22px 18px 24px; }
-  .hero--split h1 { font-size: clamp(26px, 6.5vw, 34px); }
-  .hero--split p { margin: 0.8rem 0 1.1rem; }
-  .hero--split .hero-media { aspect-ratio: 1.75; }
+  .hero--split .hero-copy {
+    padding: 22px 18px 24px;
+  }
+
+  .hero--split h1 {
+    font-size: clamp(26px, 6.5vw, 34px);
+  }
+
+  .hero--split p {
+    margin: 0.8rem 0 1.1rem;
+  }
+
+  .hero--split .hero-media {
+    aspect-ratio: 1.75;
+  }
 }
 
 @media (max-width: 360px) {
-  .hero--split .hero-copy { padding: 20px 15px 22px; }
+  .hero--split .hero-copy {
+    padding: 20px 15px 22px;
+  }
+
   .hero--split h1 { font-size: 25px; }
-  .hero--split .hero-media { aspect-ratio: 1.65; }
+
+  .hero--split .hero-media {
+    aspect-ratio: 1.65;
+  }
 }
 
 /* ========================================
    WHAT OUTPICKZ HANDLES FOR YOU
-   ASYMMETRIC SERVICE GRID
+   ASYMMETRIC BENTO LAYOUT
 ======================================== */
 
 .service-bento {
@@ -2853,7 +1902,9 @@ html {
 
 .service-bento-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns:
+    minmax(0, 1.25fr)
+    repeat(2, minmax(0, 1fr));
   grid-template-rows: repeat(2, minmax(106px, auto));
   gap: 0.8rem;
   list-style: none;
@@ -2896,7 +1947,7 @@ html {
   height: 1.35rem;
 }
 
-/* A larger visual anchor on the left */
+/* Main service card */
 
 .service-bento-item-1 {
   grid-row: span 2;
@@ -2926,17 +1977,19 @@ html {
   max-width: 17ch;
 }
 
-/* Packaging takes the upper right row */
+/* Packaging card */
 
 .service-bento-item-2 {
   grid-column: span 2;
   background: #f4f8f4;
 }
 
-/* Medium screens: balanced 2 x 2 grid */
+/* Services — Tablets */
 
 @media (max-width: 900px) {
-  .service-bento { margin-top: 2.5rem; }
+  .service-bento {
+    margin-top: 2.5rem;
+  }
 
   .service-bento-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2974,11 +2027,16 @@ html {
   }
 }
 
-/* Mobile: four compact, easy-to-read service rows */
+/* Services — Mobile */
 
 @media (max-width: 600px) {
-  .service-bento { margin-top: 2rem; }
-  .service-bento > h2 { font-size: 1.5rem; }
+  .service-bento {
+    margin-top: 2rem;
+  }
+
+  .service-bento > h2 {
+    font-size: 1.5rem;
+  }
 
   .service-bento-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -2991,7 +2049,9 @@ html {
     gap: 0.8rem;
   }
 
-  .service-bento-item h3 { font-size: 0.9rem; }
+  .service-bento-item h3 {
+    font-size: 0.9rem;
+  }
 
   .service-bento-icon,
   .service-bento-item-1 .service-bento-icon {
@@ -2999,3 +2059,67 @@ html {
     height: 2.45rem;
   }
 }
+
+/* ========================================
+   HIGH-RESOLUTION OUTPICKZ LOGO
+   NAVBAR AND FOOTER
+======================================== */
+
+:root {
+  --brand-logo-width: 190px;
+}
+
+.site-header .brand,
+.footer-simple-brand > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: var(--brand-logo-width);
+  max-width: 100%;
+}
+
+/* Preserve original logo proportions */
+
+.site-header .brand img,
+.footer-simple-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  aspect-ratio: 2048 / 754;
+  object-fit: contain;
+  object-position: left center;
+  image-rendering: auto;
+  filter: none;
+  opacity: 1;
+}
+
+/* Laptop logo */
+
+@media (max-width: 1200px) {
+  :root {
+    --brand-logo-width: 180px;
+  }
+}
+
+/* Tablet logo */
+
+@media (max-width: 1024px) {
+  :root {
+    --brand-logo-width: 170px;
+  }
+}
+
+/* Mobile logo */
+
+@media (max-width: 600px) {
+  :root {
+    --brand-logo-width: 175px;
+  }
+}
+
+/* ========================================
+   END OF GLOBAL STYLESHEET
+======================================== */

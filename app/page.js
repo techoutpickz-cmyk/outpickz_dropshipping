@@ -296,14 +296,14 @@ export default function Home() {
           <div className="footer-simple-brand">
             <a href="#overview" aria-label="Outpickz home">
               <Image
-                src="/images/logo-footer.webp"
+                src="/images/logo.webp"
                 alt="Outpickz"
                 width={2048}
                 height={754}
                 unoptimized
               />
             </a>
-            <p>Build your business. We'll handle the rest.</p>
+            <p>Empowering entrepreneurs. Simplifying dropshipping.</p>
 
             <div className="footer-simple-socials">
               {siteConfig.socials.map(({ label, icon, href }) => (
