@@ -358,6 +358,8 @@ export default function Header() {
           <a
             className="button button-soft mobile-start"
             href={siteConfig.startUrl}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Start Dropshipping
             <Icon name="arrow" />
@@ -369,6 +371,8 @@ export default function Header() {
         <a
           className="button button-soft desktop-start"
           href={siteConfig.startUrl}
+          target="_blank"
+          rel="noopener noreferrer"
         >
           Start Dropshipping
           <Icon name="arrow" />

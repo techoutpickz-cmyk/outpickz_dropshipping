@@ -2120,6 +2120,329 @@ html {
   }
 }
 
+
+/* ========================================
+   OUTPICKZ FULL BANNER AUTO SLIDER
+======================================== */
+
+.op-banner-slider {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #f4f8f4;
+}
+
+.op-banner-stage {
+  display: grid;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+}
+
+/* ========================================
+   SMOOTH CROSSFADE ANIMATION
+======================================== */
+
+.op-banner-slide {
+  position: relative;
+  grid-area: 1 / 1;
+
+  display: grid;
+  align-items: center;
+
+  min-height: clamp(350px, 32vw, 480px);
+
+  overflow: hidden;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 950ms ease,
+    visibility 0s linear 950ms;
+}
+
+.op-banner-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+
+  z-index: 1;
+
+  transition-delay: 0s;
+}
+
+/* ========================================
+   FULL WIDTH BANNER IMAGE
+======================================== */
+
+.op-banner-media {
+  position: absolute;
+  inset: 0;
+
+  overflow: hidden;
+
+  background: #eee8de;
+}
+
+.op-banner-image {
+  object-fit: cover;
+  object-position: 70% center;
+
+  transform: scale(1.045);
+
+  transition:
+    transform 4500ms ease-out;
+}
+
+.op-banner-active .op-banner-image {
+  transform: scale(1);
+}
+
+/* ========================================
+   SOFT IMAGE OVERLAY
+======================================== */
+
+.op-banner-media::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    #f7faf5 0%,
+    rgba(247, 250, 245, 0.97) 24%,
+    rgba(247, 250, 245, 0.85) 40%,
+    rgba(247, 250, 245, 0.22) 57%,
+    transparent 73%
+  );
+
+  pointer-events: none;
+}
+
+/* ========================================
+   ANIMATED BANNER CONTENT
+======================================== */
+
+.op-banner-copy {
+  position: relative;
+  z-index: 1;
+
+  max-width: min(52%, 690px);
+
+  padding: clamp(28px, 4vw, 64px);
+  padding-bottom: 92px;
+
+  transform: translateY(34px);
+
+  transition:
+    transform 850ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.op-banner-active .op-banner-copy {
+  transform: translateY(0);
+}
+
+.op-banner-title {
+  max-width: 19ch;
+
+  margin: 0;
+
+  color: #10241d;
+
+  font-size: clamp(30px, 3.5vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+.op-banner-title span {
+  color: #216a4d;
+}
+
+.op-banner-description {
+  max-width: 38rem;
+
+  margin: 1rem 0 1.3rem;
+
+  color: #303b34;
+
+  font-size: clamp(14px, 1.1vw, 17px);
+  line-height: 1.65;
+}
+
+/* ========================================
+   MINIMAL FLOATING PAGINATION
+======================================== */
+
+.op-banner-controls {
+  position: absolute;
+
+  z-index: 3;
+
+  bottom: 18px;
+  left: clamp(28px, 4vw, 64px);
+
+  display: flex;
+  align-items: center;
+
+  gap: 2px;
+
+  padding: 2px 6px;
+
+  border-radius: 100px;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  box-shadow:
+    0 2px 12px rgba(16, 36, 29, 0.08);
+}
+
+.op-banner-dot,
+.op-banner-pause {
+  display: grid;
+  place-items: center;
+
+  width: 36px;
+  height: 44px;
+
+  padding: 0;
+
+  border: 0;
+
+  background: transparent;
+  color: #145c3b;
+
+  cursor: pointer;
+}
+
+.op-banner-dot::before {
+  content: "";
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 100px;
+
+  background: #afc3b1;
+
+  transition:
+    width 250ms ease,
+    background-color 250ms ease;
+}
+
+.op-banner-current::before {
+  width: 25px;
+
+  background: #216a4d;
+}
+
+.op-banner-pause {
+  width: 44px;
+
+  font-size: 15px;
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1050px) {
+  .op-banner-copy {
+    max-width: 56%;
+
+    padding: 30px 24px 90px;
+  }
+
+  .op-banner-title {
+    font-size: clamp(28px, 3.6vw, 42px);
+  }
+
+  .op-banner-controls {
+    left: 24px;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+  .op-banner-slider {
+    border-radius: 0.85rem;
+  }
+
+  .op-banner-slide {
+    grid-template-rows: 1fr auto;
+
+    min-height: 0;
+
+    align-items: stretch;
+  }
+
+  .op-banner-copy {
+    grid-row: 1;
+
+    max-width: none;
+
+    padding: 26px 20px 24px;
+
+    background: #f4f8f4;
+  }
+
+  .op-banner-title {
+    font-size: clamp(28px, 6.5vw, 38px);
+  }
+
+  .op-banner-description {
+    margin: 0.9rem 0 1.2rem;
+
+    font-size: 14px;
+  }
+
+  .op-banner-media {
+    grid-row: 2;
+
+    position: relative;
+
+    aspect-ratio: 1.7;
+
+    min-height: 0;
+  }
+
+  .op-banner-media::after {
+    display: none;
+  }
+
+  .op-banner-image {
+    object-position: 85% center;
+  }
+
+  .op-banner-controls {
+    left: 50%;
+    bottom: 10px;
+
+    transform: translateX(-50%);
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .op-banner-slide,
+  .op-banner-image,
+  .op-banner-copy,
+  .op-banner-dot::before {
+    transition: none;
+    transform: none;
+  }
+}
+
+
 /* ========================================
    END OF GLOBAL STYLESHEET
 ======================================== */

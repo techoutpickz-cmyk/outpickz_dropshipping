@@ -1,10 +1,19 @@
 const email = "contactoutpickz@gmail.com";
 
-// Start Dropshipping continues to use the existing enquiry email.
+
+const whatsappNumber = "9895411720";
+
+// Pre-filled WhatsApp message
+const whatsappMessage =
+  "Hi Outpickz, I am interested in starting dropshipping. Please share more details.";
+
 export const siteConfig = {
   email,
-  startUrl: `mailto:${email}?subject=${encodeURIComponent(
-    "Outpickz Dropshipping enquiry",
+
+  whatsappNumber,
+
+  startUrl: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+    whatsappMessage,
   )}`,
 
   importantLinks: [
