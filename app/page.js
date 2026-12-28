@@ -141,7 +141,7 @@ export default function Home() {
               <Image
                 className="who-image"
                 src="/images/entrepreneur.webp"
-                alt="Entrepreneur working on a laptop"
+                alt="Woman working on a laptop in a bright, minimalist office"
                 width={119}
                 height={97}
                 sizes="(max-width: 480px) 38vw, 15vw"
@@ -220,7 +220,7 @@ export default function Home() {
             <div className="why-showcase-photo">
               <Image
                 src="/images/warehouse.webp"
-                alt="Outpickz fulfillment team preparing ecommerce orders"
+                alt="Aesthetic collection of modern lifestyle and travel essentials"
                 fill
                 className="why-showcase-image"
                 sizes="(max-width: 600px) 92vw, (max-width: 1050px) 90vw, 35vw"

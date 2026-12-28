@@ -21,7 +21,7 @@ const slides = [
     description:
       "Sell products online without holding inventory. We handle fulfillment while you focus on growing your business.",
     image: "/images/hero.webp",
-    alt: "Online store on a laptop with shipping boxes",
+    alt: "Minimalist display of modern lifestyle and tech accessories",
   },
   {
     title: (
@@ -32,7 +32,7 @@ const slides = [
     description:
       "From product sourcing and quality checks to packaging and delivery, Outpickz handles your logistics.",
     image: "/images/hero-slide-2.webp",
-    alt: "Warehouse associate checking orders on a tablet",
+    alt: "Minimalist desk setup with modern lifestyle and office accessories",
   },
   {
     title: (
@@ -43,7 +43,7 @@ const slides = [
     description:
       "Whether you are a student, freelancer or aspiring entrepreneur, start selling products with Outpickz.",
     image: "/images/hero-slide-3.webp",
-    alt: "Entrepreneur managing an online shop from her workspace",
+    alt: "Minimalist e-commerce workspace with lifestyle products and laptop",
   },
 ];
 
