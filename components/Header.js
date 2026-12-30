@@ -31,50 +31,47 @@ export default function Header() {
   const [active, setActive] = useState("overview");
 
   const headerRef = useRef(null);
-  const hasNavigated = useRef(false);
   const frameRef = useRef(null);
 
   const sharedSectionPreference = useRef("what-is-dropshipping");
 
   /* ========================================
-     RESET TO OVERVIEW ON REFRESH
+     RESTORE SCROLL POSITION ON REFRESH
   ======================================== */
 
   useLayoutEffect(() => {
-    window.history.scrollRestoration = "manual";
-
-    const resetOverview = () => {
-      if (hasNavigated.current) return;
-
-      setActive("overview");
-
-      // Remove existing URL hash
-      if (window.location.hash) {
-        window.history.replaceState(
-          window.history.state,
-          "",
-          window.location.pathname + window.location.search,
-        );
-      }
-
-      // Scroll instantly to the top
-      window.scrollTo({
-        top: 0,
-        left: 0,
-        behavior: "instant",
-      });
-    };
-
-    resetOverview();
-
-    if (document.readyState !== "complete") {
-      window.addEventListener("load", resetOverview, {
-        once: true,
-      });
+    // Allow the browser to restore scroll position
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "auto";
     }
 
+    const height = headerRef.current?.offsetHeight || 80;
+
+    document.documentElement.style.setProperty(
+      "--sticky-header-offset",
+      `${height + 16}px`,
+    );
+
+    const syncHash = () => {
+      const id = window.location.hash.slice(1);
+
+      if (!sectionIds.includes(id)) return;
+
+      if (id === "what-is-dropshipping" || id === "who-can-start") {
+        sharedSectionPreference.current = id;
+      }
+
+      setActive(id);
+    };
+
+    syncHash();
+
+    window.addEventListener("hashchange", syncHash);
+    window.addEventListener("popstate", syncHash);
+
     return () => {
-      window.removeEventListener("load", resetOverview);
+      window.removeEventListener("hashchange", syncHash);
+      window.removeEventListener("popstate", syncHash);
     };
   }, []);
 
@@ -88,13 +85,12 @@ export default function Header() {
 
       const scrollPosition = window.scrollY;
 
-      // Always highlight Overview at the top
+      // Highlight Overview at the top
       if (scrollPosition <= 10) {
         setActive("overview");
         return;
       }
 
-      // Detect visible section below the sticky navbar
       const detectionPoint = headerHeight + 40;
 
       const sections = sectionIds
@@ -128,7 +124,7 @@ export default function Header() {
         }
       });
 
-      // Keep FAQs active at the bottom of the page
+      // Highlight FAQs at the bottom
       const isAtBottom =
         window.scrollY + window.innerHeight >=
         document.documentElement.scrollHeight - 10;
@@ -149,7 +145,7 @@ export default function Header() {
       });
     };
 
-    /* Measure actual sticky navbar height */
+    /* Measure sticky navbar height */
 
     const updateHeaderHeight = () => {
       const height = headerRef.current?.offsetHeight || 80;
@@ -162,38 +158,11 @@ export default function Header() {
       handleScroll();
     };
 
-    const markManualNavigation = (event) => {
-      if (
-        event.type === "keydown" &&
-        ![
-          "ArrowUp",
-          "ArrowDown",
-          "PageUp",
-          "PageDown",
-          "Home",
-          "End",
-          " ",
-        ].includes(event.key)
-      ) {
-        return;
-      }
-
-      hasNavigated.current = true;
-    };
-
     window.addEventListener("scroll", handleScroll, {
       passive: true,
     });
 
     window.addEventListener("resize", updateHeaderHeight);
-
-    window.addEventListener("wheel", markManualNavigation, { passive: true });
-
-    window.addEventListener("touchmove", markManualNavigation, {
-      passive: true,
-    });
-
-    window.addEventListener("keydown", markManualNavigation);
 
     let resizeObserver;
 
@@ -219,15 +188,8 @@ export default function Header() {
 
       window.removeEventListener("resize", updateHeaderHeight);
 
-      window.removeEventListener("wheel", markManualNavigation);
-
-      window.removeEventListener("touchmove", markManualNavigation);
-
-      window.removeEventListener("keydown", markManualNavigation);
-
       if (frameRef.current !== null) {
         window.cancelAnimationFrame(frameRef.current);
-
         frameRef.current = null;
       }
 
@@ -258,13 +220,29 @@ export default function Header() {
   ======================================== */
 
   const handleNavigation = (event, id) => {
-    event.preventDefault();
+    // Preserve modified clicks
+    if (
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey ||
+      event.button !== 0
+    ) {
+      return;
+    }
 
     const section = document.getElementById(id);
 
     if (!section) return;
 
-    hasNavigated.current = true;
+    event.preventDefault();
+
+    // Keep the selected section in the URL
+    const hash = `#${id}`;
+
+    if (window.location.hash !== hash) {
+      window.history.pushState(window.history.state, "", hash);
+    }
 
     if (id === "what-is-dropshipping" || id === "who-can-start") {
       sharedSectionPreference.current = id;
@@ -279,7 +257,7 @@ export default function Header() {
 
     const behavior = prefersReducedMotion ? "instant" : "smooth";
 
-    // Overview returns to the top
+    // Return to top only when Overview is clicked
     if (id === "overview") {
       window.scrollTo({
         top: 0,
@@ -289,7 +267,7 @@ export default function Header() {
       return;
     }
 
-    // Smooth scroll to selected section
+    // Scroll to selected section
     section.scrollIntoView({
       behavior,
       block: "start",
